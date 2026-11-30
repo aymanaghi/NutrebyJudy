@@ -91,6 +91,33 @@ h2 em{font-style:italic;font-weight:300;color:var(--sage-dark)}
 .service h3{font-size:1.15rem;font-weight:600;margin-bottom:.5rem}
 .service p{font-size:.93rem;color:var(--ink-mid)}
 
+
+/* pricing */
+.pricing{background:var(--white)}
+.consult{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:2.2rem;margin-bottom:3rem;display:grid;grid-template-columns:1fr auto;gap:1.5rem 3rem;align-items:end}
+.consult h3,.plans-title{font-size:1.25rem;font-weight:600;grid-column:1/-1}
+.plans-title{margin-bottom:1.25rem}
+.price-list{list-style:none}
+.price-list li{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.price-list li:last-child{border-bottom:none}
+.price-list b{display:block;font-weight:600}
+.price-list span{font-size:.88rem;color:var(--ink-light)}
+.price-list strong{font-size:1.4rem;font-weight:700;color:var(--sage-dark)}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;align-items:stretch}
+.plan{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:2rem;display:flex;flex-direction:column}
+.plan-name{font-weight:600;color:var(--ink-mid);text-transform:capitalize}
+.plan-price{font-size:2.8rem;font-weight:700;letter-spacing:-.03em;color:var(--sage-dark);line-height:1.1;margin:.4rem 0 1.2rem}
+.plan ul{list-style:none;margin-bottom:1.8rem;flex:1}
+.plan li{position:relative;padding-left:1.6rem;margin-bottom:.5rem;color:var(--ink-mid);font-size:.95rem}
+.plan li::before{content:'';position:absolute;left:0;top:.45em;width:12px;height:7px;border-left:2px solid var(--sage);border-bottom:2px solid var(--sage);transform:rotate(-45deg)}
+.plan .btn,.consult .btn{justify-content:center}
+.plan-feat{background:var(--sage-dark);border-color:var(--sage-dark)}
+.plan-feat .plan-name,.plan-feat li{color:rgba(255,255,255,.8)}
+.plan-feat .plan-price{color:var(--white)}
+.plan-feat li::before{border-color:var(--sage-light)}
+.btn-light{background:var(--white);color:var(--sage-dark)}
+.btn-light:hover{background:var(--cream);transform:translateY(-2px)}
+
 /* steps */
 .how{background:var(--sage-dark);color:var(--white)}
 .how h2,.how .eyebrow{color:var(--white)}
@@ -136,6 +163,8 @@ footer{padding:2.5rem 0;border-top:1px solid var(--line)}
   .hero-art{aspect-ratio:4/3;max-height:420px}
   .services-grid{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:1fr 1fr}
+  .plans{grid-template-columns:1fr}
+  .consult{grid-template-columns:1fr}
   section{padding:4.5rem 0}
   .contact-box{padding:2.2rem}
 }
@@ -161,6 +190,7 @@ footer{padding:2.5rem 0;border-top:1px solid var(--line)}
     <ul class="nav-links">
       <li><a href="#about">About</a></li>
       <li><a href="#services">Services</a></li>
+      <li><a href="#pricing">Pricing</a></li>
       <li><a href="#how">How it works</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -237,39 +267,79 @@ footer{padding:2.5rem 0;border-top:1px solid var(--line)}
   <div class="wrap">
     <div class="sec-head reveal">
       <p class="eyebrow">Services</p>
-      <h2>How I can <em>help you</em></h2>
+      <h2>What's <em>included</em></h2>
       <p>Every program starts with a full assessment and turns into a plan made for you.</p>
     </div>
     <div class="services-grid">
       <article class="service reveal">
         <div class="ico"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
-        <h3>Nutrition assessment</h3>
-        <p>A full review of your health history, eating habits, lifestyle and goals to set the starting point.</p>
+        <h3>Full dietary and medical assessment</h3>
+        <p>A complete look at your eating habits and medical history so your plan starts from the right place.</p>
       </article>
       <article class="service reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
-        <h3>Weight management</h3>
-        <p>Sustainable plans for losing, gaining or maintaining weight, without extreme restriction.</p>
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/></svg></div>
+        <h3>Customized meal plan</h3>
+        <p>A meal plan built around your lifestyle, schedule and the foods you enjoy.</p>
       </article>
       <article class="service reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21.2l8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/></svg></div>
-        <h3>Health-focused nutrition</h3>
-        <p>Dietary support alongside your doctor's care for conditions such as diabetes, cholesterol and digestive issues.</p>
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v7M8 10h8M9 21l3-7 3 7"/></svg></div>
+        <h3>Body composition analysis</h3>
+        <p>Track more than weight: see how your body composition changes as you progress.</p>
       </article>
       <article class="service reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
-        <h3>Personalized meal plans</h3>
-        <p>Practical weekly plans with foods you enjoy, built around your schedule and budget.</p>
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
+        <h3>Lifestyle, habits and goals review</h3>
+        <p>We go through your routine, habits and goals together to find what will work for you.</p>
       </article>
       <article class="service reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
-        <h3>Active lifestyle nutrition</h3>
-        <p>Fuel for training, recovery and energy, whether you're starting out or training regularly.</p>
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></div>
+        <h3>Practical nutrition tips</h3>
+        <p>Simple, realistic tips you can use every day, at home, at work or eating out.</p>
       </article>
       <article class="service reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
-        <h3>Follow-ups and support</h3>
-        <p>Regular check-ins to track progress, answer questions and adjust your plan as you go.</p>
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 8h14"/><path d="M5 8l-3 7a4 4 0 0 0 6 0zM19 8l-3 7a4 4 0 0 0 6 0z"/></svg></div>
+        <h3>Portion and food choice guidance</h3>
+        <p>Clear guidance on portion sizes and choosing foods that support your goals.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Pricing</p>
+      <h2>Simple, <em>clear prices</em></h2>
+      <p>Book a single session, or choose a subscription for ongoing support.</p>
+    </div>
+    <div class="consult reveal">
+      <h3>Consultations</h3>
+      <ul class="price-list">
+          <li><div><b>First consultation</b><span>Full assessment and your personalized plan</span></div><strong>$40</strong></li>
+          <li><div><b>Follow-up consultation</b><span>Progress review and plan adjustments</span></div><strong>$30</strong></li>
+          <li><div><b>Body composition report</b><span>Detailed body composition analysis</span></div><strong>$20</strong></li>
+      </ul>
+      <a class="btn btn-main" href="https://wa.me/96170080986?text=Hi%20Judy%2C%20I%27d%20like%20to%20book%20a%20first%20consultation" target="_blank" rel="noopener">Book first consultation</a>
+    </div>
+    <h3 class="plans-title reveal">Subscriptions</h3>
+    <div class="plans">
+      <article class="plan reveal">
+        <p class="plan-name">1 month subscription</p>
+        <p class="plan-price">$100</p>
+        <ul><li>1 personalized plan</li><li>2 follow-up sessions</li></ul>
+        <a class="btn btn-main" href="https://wa.me/96170080986?text=Hi%20Judy%2C%20I%27m%20interested%20in%20the%201%20month%20subscription%20%28%24100%29" target="_blank" rel="noopener">Choose 1 month</a>
+      </article>
+      <article class="plan plan-feat reveal">
+        <p class="plan-name">3 months subscription</p>
+        <p class="plan-price">$200</p>
+        <ul><li>1 personalized plan</li><li>6 follow-up sessions</li></ul>
+        <a class="btn btn-light" href="https://wa.me/96170080986?text=Hi%20Judy%2C%20I%27m%20interested%20in%20the%203%20months%20subscription%20%28%24200%29" target="_blank" rel="noopener">Choose 3 months</a>
+      </article>
+      <article class="plan reveal">
+        <p class="plan-name">6 months subscription</p>
+        <p class="plan-price">$400</p>
+        <ul><li>1 personalized plan</li><li>12 consultation sessions</li></ul>
+        <a class="btn btn-main" href="https://wa.me/96170080986?text=Hi%20Judy%2C%20I%27m%20interested%20in%20the%206%20months%20subscription%20%28%24400%29" target="_blank" rel="noopener">Choose 6 months</a>
       </article>
     </div>
   </div>

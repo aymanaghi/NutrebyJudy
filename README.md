@@ -15,7 +15,8 @@ Website for **Judy Alsamarji**, licensed dietitian (MSc Nutrition, Lebanese Amer
 
 - **Hero:** intro and Book on WhatsApp button
 - **About:** approach and credentials
-- **Services:** nutrition assessment, weight management, health-focused nutrition, meal plans, active lifestyle nutrition, follow-ups
+- **Services:** full dietary and medical assessment, customized meal plan, body composition analysis, lifestyle and goals review, practical nutrition tips, portion and food choice guidance
+- **Pricing:** consultations (first $40, follow-up $30, body composition report $20) and subscriptions (1 month $100, 3 months $200, 6 months $400). Each button opens WhatsApp with the chosen package pre-filled.
 - **How it works:** four steps from first message to follow-up
 - **Contact:** WhatsApp, Instagram, LinkedIn and Linktree
 - Floating WhatsApp button on every screen
@@ -26,9 +27,10 @@ A single static `index.html` with no build step and no dependencies other than t
 
 ## Editing
 
-- **Text:** edit `index.html` directly. Each section is marked with its `id` (`about`, `services`, `how`, `contact`).
+- **Text:** edit `index.html` directly. Each section is marked with its `id` (`about`, `services`, `pricing`, `how`, `contact`).
 - **Colors:** change the CSS variables in `:root` at the top of the `<style>` block (`--sage-dark` is the main brand green).
-- **Phone number:** search for `96170080986` and replace every match (there are 4 WhatsApp links).
+- **Prices:** edit the `#pricing` section in `index.html`, then update the button messages next to each price.
+- **Phone number:** search for `96170080986` and replace every match (there are 8 WhatsApp links).
 - **Photo:** replace the leaf illustration inside `.hero-art` with an `<img>` tag and add the image file to the repo.
 
 ## Deploy
