@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nutre by Judy | Judy Alsamarji, Licensed Dietitian</title>
+<meta name="description" content="Judy Alsamarji, licensed dietitian with an MSc in Nutrition from LAU. Personalized online nutrition consultations. Book on WhatsApp.">
+<meta property="og:title" content="Nutre by Judy | Licensed Dietitian">
+<meta property="og:description" content="Personalized, science-based nutrition. Online consultations with Judy Alsamarji, MSc Nutrition (LAU).">
+<meta name="theme-color" content="#4A6B4A">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%234A6B4A'/><path d='M20 44c0-14 10-24 24-24-1 14-10 24-24 24z' fill='%23FAF7F2'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --cream:#FAF7F2;--white:#FFFFFF;
+  --sage:#7A9B7A;--sage-light:#C9DCC9;--sage-pale:#E8F0E8;--sage-dark:#4A6B4A;--sage-deep:#34503A;
+  --ink:#2C2418;--ink-mid:#5E5040;--ink-light:#94836E;
+  --line:rgba(74,107,74,.16);
+  --radius:20px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Open Sans',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(250,247,242,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:1.15rem;letter-spacing:-.01em}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:var(--sage-dark);display:grid;place-items:center}
+.logo small{font-weight:400;color:var(--sage-dark)}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{text-decoration:none;font-size:.9rem;color:var(--ink-mid);font-weight:500;transition:color .2s}
+.nav-links a:hover{color:var(--sage-dark)}
+.btn{display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;font-weight:600;font-size:.95rem;border-radius:100px;padding:.9rem 1.7rem;transition:transform .2s,background .2s,box-shadow .2s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex-shrink:0}
+.btn-main{background:var(--sage-dark);color:var(--white)}
+.btn-main:hover{background:var(--sage-deep);transform:translateY(-2px);box-shadow:0 10px 24px rgba(74,107,74,.25)}
+.btn-ghost{color:var(--sage-dark);border:1.5px solid var(--sage-light)}
+.btn-ghost:hover{background:var(--sage-pale)}
+.btn-sm{padding:.6rem 1.2rem;font-size:.85rem}
+
+/* hero */
+.hero{padding:5rem 0 6rem}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--sage-dark);margin-bottom:1.4rem}
+.eyebrow::before{content:'';width:32px;height:1.5px;background:var(--sage)}
+h1{font-size:clamp(2.6rem,5.4vw,4.3rem);line-height:1.08;font-weight:700;letter-spacing:-.03em;margin-bottom:1.4rem}
+h1 em{font-style:italic;font-weight:300;color:var(--sage-dark)}
+.lead{font-size:1.1rem;color:var(--ink-mid);max-width:500px;margin-bottom:2.2rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:2.4rem}
+.creds{display:flex;flex-wrap:wrap;gap:.6rem}
+.cred{font-size:.82rem;font-weight:500;color:var(--sage-deep);background:var(--sage-pale);border-radius:100px;padding:.4rem .95rem}
+
+.hero-art{position:relative;aspect-ratio:4/5;border-radius:32px;background:var(--sage-dark);overflow:hidden}
+.hero-art svg.leaves{position:absolute;inset:0;width:100%;height:100%}
+.hero-card{position:absolute;left:24px;right:24px;bottom:24px;background:var(--white);border-radius:var(--radius);padding:1.3rem 1.4rem;display:flex;align-items:center;gap:1rem;box-shadow:0 16px 40px rgba(0,0,0,.14)}
+.avatar{width:54px;height:54px;border-radius:50%;background:var(--sage-pale);color:var(--sage-dark);display:grid;place-items:center;font-weight:700;font-size:1.05rem;flex-shrink:0}
+.hero-card b{display:block;font-size:1rem}
+.hero-card span{font-size:.82rem;color:var(--ink-light)}
+.online{margin-left:auto;display:flex;align-items:center;gap:.4rem;font-size:.75rem;font-weight:600;color:var(--sage-dark)}
+.online i{width:8px;height:8px;border-radius:50%;background:#3FA45B;box-shadow:0 0 0 4px rgba(63,164,91,.18)}
+
+/* sections */
+section{padding:6rem 0}
+h2{font-size:clamp(2rem,3.6vw,2.9rem);line-height:1.15;font-weight:700;letter-spacing:-.025em;margin-bottom:1.2rem}
+h2 em{font-style:italic;font-weight:300;color:var(--sage-dark)}
+.sec-head{max-width:620px;margin-bottom:3.5rem}
+.sec-head p{color:var(--ink-mid);font-size:1.05rem}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+
+/* about */
+.about{background:var(--white)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center}
+.about p{color:var(--ink-mid);margin-bottom:1.2rem}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.fact{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+.fact b{display:block;font-size:1.6rem;font-weight:700;color:var(--sage-dark);letter-spacing:-.02em;line-height:1.2;margin-bottom:.3rem}
+.fact span{font-size:.88rem;color:var(--ink-mid)}
+
+/* services */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.service{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:2rem;transition:transform .25s,box-shadow .25s,border-color .25s}
+.service:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(74,107,74,.1);border-color:var(--sage-light)}
+.ico{width:48px;height:48px;border-radius:14px;background:var(--sage-pale);display:grid;place-items:center;margin-bottom:1.3rem}
+.ico svg{width:24px;height:24px;stroke:var(--sage-dark);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.service h3{font-size:1.15rem;font-weight:600;margin-bottom:.5rem}
+.service p{font-size:.93rem;color:var(--ink-mid)}
+
+/* steps */
+.how{background:var(--sage-dark);color:var(--white)}
+.how h2,.how .eyebrow{color:var(--white)}
+.how h2 em{color:var(--sage-light)}
+.how .eyebrow::before{background:var(--sage-light)}
+.how .sec-head p{color:rgba(255,255,255,.72)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;counter-reset:s}
+.step{border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:1.8rem;background:rgba(255,255,255,.04)}
+.step::before{counter-increment:s;content:'0' counter(s);display:block;font-size:2rem;font-weight:300;color:var(--sage-light);margin-bottom:.8rem;line-height:1}
+.step h3{font-size:1.05rem;font-weight:600;margin-bottom:.4rem}
+.step p{font-size:.9rem;color:rgba(255,255,255,.72)}
+
+/* contact */
+.contact-box{background:var(--white);border:1px solid var(--line);border-radius:32px;padding:4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:3rem;align-items:center}
+.contact-box p{color:var(--ink-mid);margin-bottom:2rem;font-size:1.05rem}
+.links{display:flex;flex-direction:column;gap:.75rem}
+.link-row{display:flex;align-items:center;gap:1rem;padding:1rem 1.2rem;border:1px solid var(--line);border-radius:16px;text-decoration:none;transition:background .2s,border-color .2s}
+.link-row:hover{background:var(--sage-pale);border-color:var(--sage-light)}
+.link-row svg{width:22px;height:22px;flex-shrink:0;color:var(--sage-dark)}
+.link-row b{display:block;font-size:.95rem;font-weight:600}
+.link-row span{font-size:.82rem;color:var(--ink-light)}
+.link-row .arr{margin-left:auto;color:var(--ink-light)}
+
+footer{padding:2.5rem 0;border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-size:.85rem;color:var(--ink-light)}
+.foot a{text-decoration:none}
+.foot a:hover{color:var(--sage-dark)}
+
+/* floating whatsapp */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.2);transition:transform .2s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (max-width:960px){
+  .nav-links{display:none}
+  .hero{padding:3rem 0 4rem}
+  .hero-grid,.about-grid,.contact-box{grid-template-columns:1fr;gap:2.5rem}
+  .hero-art{aspect-ratio:4/3;max-height:420px}
+  .services-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  section{padding:4.5rem 0}
+  .contact-box{padding:2.2rem}
+}
+@media (max-width:600px){
+  .services-grid,.steps{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr 1fr}
+  .nav-in .btn span{display:none}
+  .nav-in .btn{padding:.6rem .8rem}
+  .hero-cta .btn{flex:1;justify-content:center}
+  .online{display:none}
+  .foot{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <a href="#top" class="logo" aria-label="Nutre by Judy home">
+      <span class="logo-mark"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M5 19c0-8 6-14 14-14-1 8-6 14-14 14z" fill="#FAF7F2"/></svg></span>
+      Nutre <small>by Judy</small>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-main btn-sm" href="https://wa.me/96170080986?text=Hi%20Judy%2C%20I%27d%20like%20to%20book%20a%20consultation" target="_blank" rel="noopener" aria-label="Book on WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
+      <span>Book now</span>
+    </a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Licensed Dietitian</p>
+      <h1>Eat well.<br>Feel <em>your best.</em></h1>
+      <p class="lead">I'm Judy Alsamarji, a licensed dietitian with an MSc in Nutrition from LAU. I build realistic, science-based nutrition plans around your body, your goals and your daily life.</p>
+      <div class="hero-cta">
+        <a class="btn btn-main" href="https://wa.me/96170080986?text=Hi%20Judy%2C%20I%27d%20like%20to%20book%20a%20consultation" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
+          Book on WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="#services">See services</a>
+      </div>
+      <div class="creds">
+        <span class="cred">MSc Nutrition, LAU</span>
+        <span class="cred">Licensed Dietitian</span>
+        <span class="cred">Online consultations</span>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <svg class="leaves" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+        <circle cx="320" cy="90" r="120" fill="#5C7F5C"/>
+        <circle cx="70" cy="330" r="90" fill="#557855"/>
+        <g fill="none" stroke="#C9DCC9" stroke-width="1.2" opacity=".55">
+          <circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="110"/>
+        </g>
+        <path d="M200 340 C 200 250, 200 170, 200 90" stroke="#C9DCC9" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M200 140 C 150 120, 120 80, 125 40 C 170 50, 195 90, 200 140Z" fill="#9EC49E"/>
+        <path d="M200 190 C 255 170, 285 125, 280 85 C 235 95, 205 140, 200 190Z" fill="#B8D4B8"/>
+        <path d="M200 245 C 140 230, 105 185, 105 145 C 155 150, 192 195, 200 245Z" fill="#C9DCC9"/>
+        <path d="M200 300 C 260 285, 300 240, 300 200 C 250 205, 210 250, 200 300Z" fill="#9EC49E"/>
+        <circle cx="300" cy="330" r="6" fill="#E9C46A"/><circle cx="90" cy="110" r="4" fill="#FAF7F2" opacity=".7"/>
+        <circle cx="330" cy="220" r="3" fill="#FAF7F2" opacity=".6"/>
+      </svg>
+      <div class="hero-card">
+        <div class="avatar">JA</div>
+        <div><b>Judy Alsamarji</b><span>Licensed Dietitian</span></div>
+        <div class="online"><i></i>Booking open</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <p class="eyebrow">About Judy</p>
+      <h2>Nutrition that fits <em>real life.</em></h2>
+      <p>No crash diets and no one-size-fits-all meal plans. I look at your health history, routine, preferences and goals, then build a plan you can actually stick to.</p>
+      <p>Every recommendation is grounded in current nutrition science and adjusted as you progress.</p>
+      <a class="btn btn-ghost" href="#contact">Get in touch</a>
+    </div>
+    <div class="facts reveal">
+      <div class="fact"><b>MSc</b><span>Master's in Nutrition, Lebanese American University</span></div>
+      <div class="fact"><b>Licensed</b><span>Practicing licensed dietitian</span></div>
+      <div class="fact"><b>Online</b><span>Consultations from wherever you are</span></div>
+      <div class="fact"><b>1:1</b><span>Personal plans built around you</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Services</p>
+      <h2>How I can <em>help you</em></h2>
+      <p>Every program starts with a full assessment and turns into a plan made for you.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+        <h3>Nutrition assessment</h3>
+        <p>A full review of your health history, eating habits, lifestyle and goals to set the starting point.</p>
+      </article>
+      <article class="service reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+        <h3>Weight management</h3>
+        <p>Sustainable plans for losing, gaining or maintaining weight, without extreme restriction.</p>
+      </article>
+      <article class="service reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21.2l8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/></svg></div>
+        <h3>Health-focused nutrition</h3>
+        <p>Dietary support alongside your doctor's care for conditions such as diabetes, cholesterol and digestive issues.</p>
+      </article>
+      <article class="service reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+        <h3>Personalized meal plans</h3>
+        <p>Practical weekly plans with foods you enjoy, built around your schedule and budget.</p>
+      </article>
+      <article class="service reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+        <h3>Active lifestyle nutrition</h3>
+        <p>Fuel for training, recovery and energy, whether you're starting out or training regularly.</p>
+      </article>
+      <article class="service reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h3>Follow-ups and support</h3>
+        <p>Regular check-ins to track progress, answer questions and adjust your plan as you go.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">How it works</p>
+      <h2>Four simple <em>steps</em></h2>
+      <p>Everything happens online, so you can start from home.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3>Message me</h3><p>Send a WhatsApp message to book your first consultation.</p></div>
+      <div class="step reveal"><h3>Assessment</h3><p>We talk through your history, habits and what you want to achieve.</p></div>
+      <div class="step reveal"><h3>Your plan</h3><p>You get a personalized nutrition plan you can follow day to day.</p></div>
+      <div class="step reveal"><h3>Follow-up</h3><p>We review progress together and adjust the plan as needed.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-box reveal">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Ready to <em>start?</em></h2>
+        <p>Message me on WhatsApp to book your consultation or ask any question. I'll get back to you as soon as I can.</p>
+        <a class="btn btn-main" href="https://wa.me/96170080986?text=Hi%20Judy%2C%20I%27d%20like%20to%20book%20a%20consultation" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
+          +961 70 080 986
+        </a>
+      </div>
+      <div class="links">
+        <a class="link-row" href="https://www.instagram.com/nutrebyjudy/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          <div><b>Instagram</b><span>@nutrebyjudy</span></div><span class="arr">&rarr;</span>
+        </a>
+        <a class="link-row" href="https://www.linkedin.com/in/judy-alsamarji-754a60342/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4v11H3zM9.5 9.5h3.8v1.6h.1a4.2 4.2 0 0 1 3.8-2c4 0 4.8 2.6 4.8 6v5.4h-4v-4.8c0-1.2 0-2.6-1.6-2.6s-1.9 1.2-1.9 2.5v4.9h-4z"/></svg>
+          <div><b>LinkedIn</b><span>Judy Alsamarji</span></div><span class="arr">&rarr;</span>
+        </a>
+        <a class="link-row" href="https://linktr.ee/judy.alsamarji" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+          <div><b>All links</b><span>linktr.ee/judy.alsamarji</span></div><span class="arr">&rarr;</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span>&copy; <span id="yr">2026</span> Nutre by Judy &middot; Judy Alsamarji, Licensed Dietitian</span>
+    <a href="https://www.instagram.com/nutrebyjudy/" target="_blank" rel="noopener">@nutrebyjudy</a>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/96170080986?text=Hi%20Judy%2C%20I%27d%20like%20to%20book%20a%20consultation" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
+</a>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+var els=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  els.forEach(function(el){io.observe(el)});
+}else{els.forEach(function(el){el.classList.add('in')})}
+</script>
+</body>
+</html>
