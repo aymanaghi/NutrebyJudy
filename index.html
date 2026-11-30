@@ -7,6 +7,7 @@
 <meta name="description" content="Judy Alsamarji, licensed dietitian with an MSc in Nutrition from LAU. Personalized online nutrition consultations. Book on WhatsApp.">
 <meta property="og:title" content="Nutre by Judy | Licensed Dietitian">
 <meta property="og:description" content="Personalized, science-based nutrition. Online consultations with Judy Alsamarji, MSc Nutrition (LAU).">
+<meta property="og:image" content="https://aymanaghi.github.io/NutrebyJudy/judy.jpg">
 <meta name="theme-color" content="#4A6B4A">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%234A6B4A'/><path d='M20 44c0-14 10-24 24-24-1 14-10 24-24 24z' fill='%23FAF7F2'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -57,9 +58,10 @@ h1 em{font-style:italic;font-weight:300;color:var(--sage-dark)}
 .cred{font-size:.82rem;font-weight:500;color:var(--sage-deep);background:var(--sage-pale);border-radius:100px;padding:.4rem .95rem}
 
 .hero-art{position:relative;aspect-ratio:4/5;border-radius:32px;background:var(--sage-dark);overflow:hidden}
-.hero-art svg.leaves{position:absolute;inset:0;width:100%;height:100%}
-.hero-card{position:absolute;left:24px;right:24px;bottom:24px;background:var(--white);border-radius:var(--radius);padding:1.3rem 1.4rem;display:flex;align-items:center;gap:1rem;box-shadow:0 16px 40px rgba(0,0,0,.14)}
-.avatar{width:54px;height:54px;border-radius:50%;background:var(--sage-pale);color:var(--sage-dark);display:grid;place-items:center;font-weight:700;font-size:1.05rem;flex-shrink:0}
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.hero-art::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(to top,rgba(52,80,58,.45),transparent);pointer-events:none}
+.hero-card{position:absolute;z-index:1;left:24px;right:24px;bottom:24px;background:var(--white);border-radius:var(--radius);padding:1.3rem 1.4rem;display:flex;align-items:center;gap:1rem;box-shadow:0 16px 40px rgba(0,0,0,.14)}
+.avatar{width:54px;height:54px;border-radius:50%;object-fit:cover;object-position:50% 20%;background:var(--sage-pale);color:var(--sage-dark);display:grid;place-items:center;font-weight:700;font-size:1.05rem;flex-shrink:0}
 .hero-card b{display:block;font-size:1rem}
 .hero-card span{font-size:.82rem;color:var(--ink-light)}
 .online{margin-left:auto;display:flex;align-items:center;gap:.4rem;font-size:.75rem;font-weight:600;color:var(--sage-dark)}
@@ -160,7 +162,7 @@ footer{padding:2.5rem 0;border-top:1px solid var(--line)}
   .nav-links{display:none}
   .hero{padding:3rem 0 4rem}
   .hero-grid,.about-grid,.contact-box{grid-template-columns:1fr;gap:2.5rem}
-  .hero-art{aspect-ratio:4/3;max-height:420px}
+  .hero-art{aspect-ratio:4/5;max-width:460px;width:100%;margin:0 auto}
   .services-grid{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:1fr 1fr}
   .plans{grid-template-columns:1fr}
@@ -221,23 +223,10 @@ footer{padding:2.5rem 0;border-top:1px solid var(--line)}
       </div>
     </div>
 
-    <div class="hero-art" aria-hidden="true">
-      <svg class="leaves" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
-        <circle cx="320" cy="90" r="120" fill="#5C7F5C"/>
-        <circle cx="70" cy="330" r="90" fill="#557855"/>
-        <g fill="none" stroke="#C9DCC9" stroke-width="1.2" opacity=".55">
-          <circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="110"/>
-        </g>
-        <path d="M200 340 C 200 250, 200 170, 200 90" stroke="#C9DCC9" stroke-width="3" fill="none" stroke-linecap="round"/>
-        <path d="M200 140 C 150 120, 120 80, 125 40 C 170 50, 195 90, 200 140Z" fill="#9EC49E"/>
-        <path d="M200 190 C 255 170, 285 125, 280 85 C 235 95, 205 140, 200 190Z" fill="#B8D4B8"/>
-        <path d="M200 245 C 140 230, 105 185, 105 145 C 155 150, 192 195, 200 245Z" fill="#C9DCC9"/>
-        <path d="M200 300 C 260 285, 300 240, 300 200 C 250 205, 210 250, 200 300Z" fill="#9EC49E"/>
-        <circle cx="300" cy="330" r="6" fill="#E9C46A"/><circle cx="90" cy="110" r="4" fill="#FAF7F2" opacity=".7"/>
-        <circle cx="330" cy="220" r="3" fill="#FAF7F2" opacity=".6"/>
-      </svg>
+    <div class="hero-art">
+      <img class="hero-photo" src="judy.jpg" alt="Judy Alsamarji, licensed dietitian" width="738" height="1448" fetchpriority="high">
       <div class="hero-card">
-        <div class="avatar">JA</div>
+        <img class="avatar" src="judy.jpg" alt="" width="54" height="54">
         <div><b>Judy Alsamarji</b><span>Licensed Dietitian</span></div>
         <div class="online"><i></i>Booking open</div>
       </div>

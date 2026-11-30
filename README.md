@@ -31,7 +31,7 @@ A single static `index.html` with no build step and no dependencies other than t
 - **Colors:** change the CSS variables in `:root` at the top of the `<style>` block (`--sage-dark` is the main brand green).
 - **Prices:** edit the `#pricing` section in `index.html`, then update the button messages next to each price.
 - **Phone number:** search for `96170080986` and replace every match (there are 8 WhatsApp links).
-- **Photo:** replace the leaf illustration inside `.hero-art` with an `<img>` tag and add the image file to the repo.
+- **Photo:** replace `judy.jpg` with a new image of the same name (portrait works best).
 
 ## Deploy
 
