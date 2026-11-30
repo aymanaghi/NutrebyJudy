@@ -28,7 +28,7 @@ A single static `index.html` with no build step and no dependencies other than t
 ## Editing
 
 - **Text:** edit `index.html` directly. Each section is marked with its `id` (`about`, `services`, `pricing`, `how`, `contact`).
-- **Colors:** change the CSS variables in `:root` at the top of the `<style>` block (`--sage-dark` is the main brand green).
+- **Colors:** change the CSS variables in `:root` at the top of the `<style>` block (`--brand` is the main lavender; `--brand-deep`, `--brand-mid`, `--brand-light` and `--brand-pale` are its shades).
 - **Prices:** edit the `#pricing` section in `index.html`, then update the button messages next to each price.
 - **Phone number:** search for `96170080986` and replace every match (there are 8 WhatsApp links).
 - **Photo:** replace `judy.jpg` with a new image of the same name (portrait works best).
